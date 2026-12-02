@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "updated_at": "2026-12-02T03:58:51.696Z",
+  "plugin_count": 4,
+  "withdrawn_count": 0,
+  "entries": [
+    {
+      "id": "official.lang.zh-tw",
+      "version": "1.0.0",
+      "channel": "stable",
+      "sha256": "2ff6ad79357035d68bbebe0e3700e8ef2b30d4d9ef44181532959a4525cbfbc6"
+    },
+    {
+      "id": "community.lang.ko-kr",
+      "version": "1.0.0",
+      "channel": "stable",
+      "sha256": "9e4dca0c87afd550e4988c33043d1437c4031ed0da279ac26d98425a76bb2157"
+    },
+    {
+      "id": "abadx.lang.es-es",
+      "version": "1.0.1",
+      "channel": "stable",
+      "sha256": "0cc657e11f93999de0c50fa96530582631dbbcc88481e5897d27eeb7d745da45"
+    },
+    {
+      "id": "community.lang.ar-sa",
+      "version": "1.0.0",
+      "channel": "stable",
+      "sha256": "b952dbf59588e0560402b57cfde8e47ed9e69f7a2090d64e96c431fb75056b39"
+    }
+  ]
+}
